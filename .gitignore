@@ -1,0 +1,18 @@
+# Build and compilation output
+build/
+out/
+target/
+*.class
+
+# IDE configurations
+.idea/
+.vscode/
+*.iml
+
+# Configuration files containing credentials
+config.properties
+
+# Temporary/Log files
+*.log
+*.tmp
+qrcodes/

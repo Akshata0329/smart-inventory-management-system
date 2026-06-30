@@ -1,0 +1,4 @@
+# Smart Inventory System Database Configurations - Example Placeholders
+db.url=jdbc:mysql://localhost:3306/smart_inventory
+db.user=your_username
+db.password=your_password
